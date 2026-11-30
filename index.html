@@ -316,10 +316,6 @@ section.info{display:grid;gap:12px}
 .focusgrid button[aria-pressed="true"] small{color:inherit;opacity:.75}
 .fxtag{display:inline-block;font-size:.7rem;font-weight:700;padding:1px 6px;border-radius:6px;background:var(--hit);color:var(--on-hit);vertical-align:1px}
 .swapped.fx{color:var(--fg);font-weight:600;border-left:3px solid var(--hit);padding-left:6px}
-
-.btn.addex{width:100%;margin:6px 0 2px;border-style:dashed}
-.card.addexbox{display:grid;gap:8px;margin:6px 0}
-.reset.xdel{margin-left:6px;font-size:.75rem;padding:0;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -570,7 +566,7 @@ section.info{display:grid;gap:12px}
         <p class="status" id="bk-status" aria-live="polite"></p>
       </div>
     </section>
-    <p class="credit">Übungsfotos: <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener">Free Exercise DB</a>, gemeinfrei (Unlicense). Animationen und Plan: selbst erstellt. Version 18.</p>
+    <p class="credit">Übungsfotos: <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener">Free Exercise DB</a>, gemeinfrei (Unlicense). Animationen und Plan: selbst erstellt. Version 16.</p>
   </section>
 </div>
 
@@ -781,10 +777,10 @@ const TYPES={push:{c:"var(--red)",on:"#fff"},pull:{c:"var(--blue)",on:"#fff"},le
 const LIB={
  "Bankdrücken (Multipresse oder Langhantel)":{ph:"Smith_Machine_Bench_Press",bar:20,m:["chest","delt","tri"],c:"Anfangs an der Multipresse oder mit Spotter. Stange zur unteren Brust, Schulterblätter zusammen, Füße fest am Boden.",q:"Bankdrücken richtig Anfänger",alt:["Bankdrücken Kurzhantel","Brustpresse (Maschine)"]},
  "Bankdrücken Kurzhantel":{ph:"Dumbbell_Bench_Press",db:1,m:["chest","delt","tri"],c:"Hanteln kontrolliert bis Brusthöhe, oben nicht aneinanderschlagen. Gewicht pro Hantel eintragen.",q:"Kurzhantel Bankdrücken Technik",alt:["Bankdrücken (Multipresse oder Langhantel)","Brustpresse (Maschine)"]},
- "Schrägbankdrücken Kurzhantel":{ph:"Incline_Dumbbell_Press",db:1,m:["chest","delt","tri"],c:"Bank auf ca. 30°, nicht steiler, sonst übernehmen die Schultern. Hanteln kontrolliert bis zur oberen Brust, Unterarme senkrecht, unten kurz dehnen. Erst die schwächere Seite spüren: Beide Hanteln müssen gleich hoch und gleich schnell gehen. Gewicht pro Hantel eintragen.",q:"Schrägbankdrücken Kurzhantel Technik",alt:["Schrägbank-Brustpresse (Maschine)","Cable Crossover von unten (obere Brust)","Bankdrücken Kurzhantel","Brustpresse (Maschine)"]},
+ "Schrägbankdrücken Kurzhantel":{ph:"Incline_Dumbbell_Press",db:1,m:["chest","delt","tri"],c:"Bank auf ca. 30°. Hanteln kontrolliert bis Brusthöhe, Unterarme senkrecht. Gewicht pro Hantel eintragen.",q:"Schrägbankdrücken Kurzhantel Technik",alt:["Schrägbank-Brustpresse (Maschine)","Cable Crossover von unten (obere Brust)","Bankdrücken Kurzhantel","Brustpresse (Maschine)"]},
  "Schrägbank-Brustpresse (Maschine)":{ph:"Leverage_Incline_Chest_Press",m:["chest","delt","tri"],c:"Für die obere Brust. Sitz so einstellen, dass die Griffe etwa auf Höhe der oberen Brust sind. Schulterblätter nach hinten-unten, Rücken fest am Polster, nach oben-vorne drücken und langsam zurück. Als Gewicht die aufgelegten Scheiben eintragen (pro Seite oder gesamt, aber immer gleich).",q:"Incline Chest Press Maschine Technik",alt:["Schrägbankdrücken Kurzhantel","Brustpresse (Maschine)"]},
  "Brustpresse (Maschine)":{ph:"Machine_Bench_Press",m:["chest","delt","tri"],c:"Griffe auf Brusthöhe, Schulterblätter hinten-unten, Ellbogen nicht ganz durchstrecken.",q:"Brustpresse Maschine richtig ausführen",alt:["Schrägbank-Brustpresse (Maschine)","Bankdrücken Kurzhantel","Bankdrücken (Multipresse oder Langhantel)"]},
- "Butterfly (Maschine)":{ph:"Butterfly",m:["chest"],c:"Leicht gebeugte Arme, Bewegung kommt aus der Brust. Vorne 1 Sek. fest zusammendrücken (das trifft die innere Brust), dann 2–3 Sek. langsam zurück.",q:"Butterfly Maschine Brust Technik",alt:["Cable Crossover","Cable Crossover von unten (obere Brust)"]},
+ "Butterfly (Maschine)":{ph:"Butterfly",m:["chest"],c:"Leicht gebeugte Arme, Bewegung kommt aus der Brust. Langsam zurück.",q:"Butterfly Maschine Brust Technik",alt:["Cable Crossover","Cable Crossover von unten (obere Brust)"]},
  "Cable Crossover":{ph:"Cable_Crossover",m:["chest"],c:"Seile oben, leicht nach vorne lehnen, Hände in einem Bogen nach unten vor dem Bauch zusammenführen. Trifft vor allem die untere Brust.",q:"Cable Crossover Brust Technik",alt:["Cable Crossover von unten (obere Brust)","Butterfly (Maschine)"]},
  "Cable Crossover von unten (obere Brust)":{ph:"Cable_Crossover",phNote:"gleiche Maschine, Rollen ganz unten",m:["chest","delt"],c:"Rollen ganz unten, ein Schritt nach vorne. Arme leicht gebeugt, in einem Bogen nach oben ziehen, bis sich die Hände auf Kinnhöhe treffen. Oben 1 Sek. zusammendrücken, langsam zurück. Etwas leichter als von oben, Schultern unten lassen.",q:"Low to High Cable Fly obere Brust",alt:["Cable Crossover","Schrägbank-Brustpresse (Maschine)"]},
  "Dips am Barren":{ph:"Dips_-_Triceps_Version",bw:1,m:["tri","chest"],c:"Oberkörper leicht nach vorne für mehr Brust. Nur so tief, bis die Oberarme etwa waagerecht sind, nicht tiefer als es in der Schulter angenehm ist. Schaffst du keine 6? Dann nur langsam runterlassen (3–5 Sek.) und mit den Füßen wieder hoch. Später mit Dip-Gürtel Gewicht dazu.",q:"Dips am Barren richtig Anfänger",alt:["Bank-Dips","Trizepsdrücken am Kabel (Stange)"]},
@@ -834,30 +830,30 @@ const LIB={
 /* ---------- Plan (Abend, Kraft) ---------- */
 const X=(n,s,r,p,ss,t)=>({n,s,r,p,...(ss?{ss}:{}),...(t?{t}:{})});
 const P_DEFAULT=[
-{id:"mo",wd:"Mo",short:"Push",type:"push",name:"Push A: Obere Brust zuerst",time:"ca. 80 Min",ex:[
- X("Schrägbankdrücken Kurzhantel",4,"6–10",150),X("Bankdrücken (Multipresse oder Langhantel)",3,"6–10",120),X("Cable Crossover von unten (obere Brust)",3,"12–15",60),
- X("Schulterpresse (Maschine)",3,"8–12",90),X("Seitheben Kurzhantel",3,"12–15",60),X("Trizeps Überkopf am Kabel",3,"10–12",60),
- X("Trizepsdrücken am Kabel (Seil)",3,"12–15",60,"","drop"),X("Crunches am Kabel",3,"10–15",60)]},
-{id:"di",wd:"Di",short:"Pull",type:"pull",name:"Pull A: Rücken breit + Bizeps",time:"ca. 80 Min",ex:[
- X("Latzug breit",4,"8–12",120),X("T-Bar Rudern (Brustpolster)",3,"8–12",90),X("Überzüge am Kabel (gestreckte Arme)",3,"12–15",60),
- X("Reverse Butterfly (Maschine)",3,"12–15",60),X("Schrägbank-Curls Kurzhantel",3,"10–12",60),X("Hammer-Curls Kurzhantel",3,"10–12",60),
- X("Hyperextensions",3,"12–15",60)]},
+{id:"mo",wd:"Mo",short:"Push",type:"push",name:"Push A: Brust schwer",time:"ca. 80 Min",ex:[
+ X("Bankdrücken (Multipresse oder Langhantel)",4,"6–10",150),X("Schrägbankdrücken Kurzhantel",3,"8–12",90),X("Schulterpresse (Maschine)",3,"8–12",90),
+ X("Butterfly (Maschine)",3,"12–15",60,"","drop"),X("Seitheben Kurzhantel",3,"12–15",60),X("Trizepsdrücken am Kabel (Seil)",3,"12–15",60,"","drop"),
+ X("Trizeps Überkopf am Kabel",3,"12–15",60),X("Crunches am Kabel",3,"12–15",60)]},
+{id:"di",wd:"Di",short:"Pull",type:"pull",name:"Pull A: Lat breit + Bizeps",time:"ca. 80 Min",ex:[
+ X("Latzug breit",4,"8–12",120),X("Rudern sitzend am Kabel",3,"10–12",90),X("Überzüge am Kabel (gestreckte Arme)",3,"12–15",60),
+ X("Reverse Butterfly (Maschine)",3,"12–15",60),X("Shrugs Kurzhantel",3,"10–15",60),X("Bizeps-Curls Kurzhantel",3,"10–12",60),
+ X("Hammer-Curls Kurzhantel",3,"10–12",60),X("Hyperextensions",3,"12–15",60)]},
 {id:"mi",wd:"Mi",short:"Mix",type:"legs",name:"Schultern, Bauch + Beine kurz",time:"ca. 50 Min",ex:[
  X("Beinpresse",3,"10–12",120),X("Rumänisches Kreuzheben Kurzhantel",2,"10–12",90),X("Seitheben am Kabel (einarmig)",3,"12–15",45,"","drop"),
  X("Unterarm-Curls Kurzhantel",3,"15–20",45),
  X("Beinheben hängend",3,"8–12",60),X("Unterarmstütz (Plank)",3,"30–45 s",45)]},
-{id:"do",wd:"Do",short:"Push",type:"push",name:"Push B: Brust-Maschinen + Schultern",time:"ca. 75 Min",ex:[
- X("Schrägbank-Brustpresse (Maschine)",4,"8–12",120),X("Dips am Barren",3,"6–12",90),X("Butterfly (Maschine)",3,"12–15",60,"","drop"),
- X("Schulterdrücken Kurzhantel (sitzend)",3,"8–12",90),X("Seitheben am Kabel (einarmig)",3,"12–15",45),X("Trizepsdrücken am Kabel (Stange)",3,"10–12",60),
+{id:"do",wd:"Do",short:"Push",type:"push",name:"Push B: Schultern zuerst",time:"ca. 75 Min",ex:[
+ X("Schulterdrücken Kurzhantel (sitzend)",4,"8–12",120),X("Brustpresse (Maschine)",3,"10–12",90),X("Cable Crossover",3,"12–15",60,"","drop"),
+ X("Seitheben am Kabel (einarmig)",3,"12–15",45),X("Dips am Barren",3,"6–12",90),X("Trizepsdrücken am Kabel (Stange)",3,"10–12",60),
  X("Seitstütz",3,"30–45 s",30)]},
 {id:"fr",wd:"Fr",short:"Pull",type:"pull",name:"Pull B: Rücken dick + Bizeps",time:"ca. 80 Min",ex:[
  X("Rudern an der Maschine (Brustpolster)",4,"8–12",120),X("Latzug enger Griff",3,"10–12",90),X("Einarmiges Kurzhantel-Rudern",3,"10–12",60),
  X("Face Pulls (Kabel, Seil)",3,"15",60),X("SZ-Curls",3,"8–12",75),X("Bizeps-Curls am Kabel",3,"12–15",60,"","drop"),
- X("Unterarm-Curls Kurzhantel",3,"15–20",45),X("Bauchmaschine (Crunch)",3,"10–15",60,"","rp")]},
+ X("Unterarm-Curls Kurzhantel",3,"15–20",45),X("Bauchmaschine (Crunch)",3,"12–15",60,"","rp")]},
 {id:"sa",wd:"Sa",short:"Arme",type:"arms",name:"Arme + Schultern (Supersätze)",time:"ca. 75 Min",ex:[
- X("Seitheben Kurzhantel",4,"12–15",60),X("Bizeps-Curls Kurzhantel",3,"10–12",10,"A"),X("Trizepsdrücken am Kabel (Stange)",3,"10–12",90,"A"),
+ X("Seitheben Kurzhantel",4,"12–15",60),X("Schrägbank-Curls Kurzhantel",3,"10–12",10,"A"),X("Trizepsdrücken am Kabel (Stange)",3,"10–12",90,"A"),
  X("Hammer-Curls am Kabel (Seil)",3,"12",10,"B"),X("Trizeps Überkopf am Kabel",3,"12–15",90,"B"),X("Shrugs Kurzhantel",3,"10–15",60),
- X("Crunches am Kabel",3,"10–15",60),X("Russian Twist",3,"15–20",45)]}
+ X("Crunches am Kabel",3,"12–15",60),X("Russian Twist",3,"15–20",45)]}
 ];
 /* ---------- Früheinheiten (locker) ---------- */
 const AM={
@@ -919,7 +915,6 @@ if(!store.get("gym.logFix",0)){const lg=store.get("gym.log",[]);lg.forEach(l=>{i
  lg.sort((a,b)=>a.date<b.date?-1:1);store.set("gym.log",lg);store.set("gym.logFix",1)}
 if(store.get("gym.planVer",0)>=10&&store.get("gym.planVer",0)<11){PB.forEach(d=>d.ex.forEach(x=>{if(x.n==="Dips (assistiert an der Maschine)"){x.n="Dips am Barren";x.r="6–12"}}));if(store.get("gym.plan",null))store.set("gym.plan",PB);try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k))}catch(e){}store.set("gym.planVer",11)}
 if(store.get("gym.planVer",0)<10){try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k));localStorage.removeItem("gym.swap")}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",11)}
-if(store.get("gym.planVer",0)===11){try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k));if(!store.get("gym.plan",null))localStorage.removeItem("gym.swap")}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",12)}
 if(store.get("gym.planVer",0)<5){try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k))}catch(e){}store.set("gym.planVer",5)}
 
 
@@ -933,7 +928,7 @@ const FOCUS={
 };
 const focusKey=()=>{const k=store.get("gym.focus","");return FOCUS[k]?k:""};
 const focusLvl=()=>store.get("gym.focusLvl",2)===3?3:2;
-var applyFocus=function(base){
+function applyFocus(base){
  const days=base.map(d=>({...d,ex:d.ex.map((x,j)=>({...x,src:j}))}));
  const k=focusKey();if(!k)return days;const f=FOCUS[k];
  const prim=d=>d.ex.reduce((a,x)=>a+(LIB[x.n]&&f.m.includes(LIB[x.n].m[0])?x.s:0),0);
@@ -950,10 +945,7 @@ var applyFocus=function(base){
   for(let t=0;t<f.adds.length;t++){const n=f.adds[(c+t)%f.adds.length];if(LIB[n]&&!d.ex.some(x=>x.n===n)){d.ex.unshift(tmpl(n));c=(c+t+1)%f.adds.length;added++;break}}
  });
  return days;
-};
-function getExtras(id){const x=store.get("gym.extra."+id,null);if(!x||!Array.isArray(x.list))return[];const st=store.get("gym.cur."+id,{});return(x.d===iso(new Date())||st._start)?x.list.filter(e=>LIB[e.n]):[]}
-function withExtras(days){days.forEach(d=>getExtras(d.id).forEach((e,k)=>d.ex.push({...e,src:"x"+k,xtra:1})));return days}
-const _applyFocus=applyFocus;applyFocus=base=>withExtras(_applyFocus(base));
+}
 let P=applyFocus(PB);
 function setFocus(k,lvl){
  const old=P;store.set("gym.focus",k);if(lvl)store.set("gym.focusLvl",lvl);P=applyFocus(PB);
@@ -986,7 +978,6 @@ const deloadOn=()=>{const u=store.get("gym.deloadUntil",0);return u&&Date.now()<
 const lowDay=()=>store.get("gym.lowDay","")===iso(new Date());
 const nSets=e=>(deloadOn()||lowDay())?2:(beginner?Math.min(e.s,3):e.s);
 const exCount=day=>lowDay()?Math.min(4,day.ex.length):day.ex.length;
-const visIdx=day=>day.ex.map((x,i)=>i).filter(i=>day.ex[i].xtra||!lowDay()||i<Math.min(4,day.ex.filter(x=>!x.xtra).length));
 const unit=e=>/s$/.test(e.r)?"s":"Wdh";
 const topReps=e=>{const m=e.r.match(/\d+/g);return m?+m[m.length-1]:null};
 const logAll=()=>store.get("gym.log",[]);
@@ -1129,10 +1120,10 @@ function editorHTML(d,i){
  <p class="status">Änderungen werden sofort gespeichert. Deine Trainingsgeschichte bleibt dabei erhalten.</p></article>`;
 }
 function renderPlan(){
- const upd=store.get("gym.planUpdate",0)?`<div class="banner"><b>Neuer Standardplan verfügbar: Phase 2.</b><span>Obere Brust zuerst (Schrägbank am Montag und Donnerstag), Cable Crossover von unten, T-Bar-Rudern, mehr einarmige Übungen gegen Seitenunterschiede. Du hast deinen Plan selbst bearbeitet, deshalb wurde er nicht automatisch ersetzt.</span><div class="btns2"><button class="btn primary" id="plan-upd-yes">Neuen Plan übernehmen</button><button class="btn" id="plan-upd-no">Meinen behalten</button></div></div>`:"";
+ const upd=store.get("gym.planUpdate",0)?`<div class="banner"><b>Neuer Standardplan verfügbar.</b><span>Oberkörper-Fokus, Beine nur noch kurz am Mittwoch, Drop- und Rest-Pause-Sätze. Du hast deinen Plan selbst bearbeitet, deshalb wurde er nicht automatisch ersetzt.</span><div class="btns2"><button class="btn primary" id="plan-upd-yes">Neuen Plan übernehmen</button><button class="btn" id="plan-upd-no">Meinen behalten</button></div></div>`:"";
  $("plan").innerHTML=upd+P.map((d,i)=>{if(editDay===i)return editorHTML(PB[i],i);const t=TYPES[d.type];const a=AM[d.id];
   return `<article class="card plan-day" style="--c:${t.c}"><header><h3>${d.wd}: ${esc(d.name)}</h3><span class="num">${d.time}</span></header>
-  <ol>${d.ex.map((_,j)=>{const e=exAt(d,j);return `<li>${e.fx?'<b class="fxtag">Fokus</b> ':''}${e.fmove?'<b class="fxtag">Fokus zuerst</b> ':''}${e.xtra?'<b class="fxtag">Extra heute</b> ':''}${esc(e.n)} <span>${nSets(e)} × ${e.r}${e.ss?` · Supersatz ${e.ss}`:''}${e.t?` · ${TECH[e.t]}`:''}</span></li>`}).join('')}</ol>
+  <ol>${d.ex.map((_,j)=>{const e=exAt(d,j);return `<li>${e.fx?'<b class="fxtag">Fokus</b> ':''}${e.fmove?'<b class="fxtag">Fokus zuerst</b> ':''}${esc(e.n)} <span>${nSets(e)} × ${e.r}${e.ss?` · Supersatz ${e.ss}`:''}${e.t?` · ${TECH[e.t]}`:''}</span></li>`}).join('')}</ol>
   <p class="status">Früh (optional): ${a.name}, ${a.time}</p>
   <div class="btns2"><button class="btn${i===planToday()?' primary':''}" data-start="${i}">${i===planToday()?'Heute starten':'Starten'}</button><button class="btn" data-edit="${i}">Bearbeiten</button></div></article>`}).join('')
   +`<article class="card plan-day" style="--c:var(--line)"><header><h3>So: Ruhetag</h3></header><p class="lead">Muskeln wachsen in der Pause. Höchstens ein Spaziergang. Guter Tag fürs wöchentliche Backup und den Wochenrückblick.</p></article>`;
@@ -1141,8 +1132,6 @@ function renderPlan(){
  renderLib();renderBag();
 }
 const ROAD=[
- {s:"Fertig · V18",t:"Plan Phase 2",d:"Obere Brust zuerst an beiden Push-Tagen, Crossover von unten, T-Bar-Rudern, Kurzhanteln und einarmige Übungen gegen Seitenunterschiede."},
- {s:"Fertig · V16",t:"Schwachstellen-Fokus und Extra-Übungen",d:"Fokus auf einen Muskel wählen, Zusatzübungen nur für ein Training hinzufügen."},
  {s:"Fertig · V10",t:"Oberkörper-Fokus",d:"Beine nur noch kurz am Mittwoch (Erhaltung), mehr Platz für Schultern, Arme und Bauch."},
  {s:"Fertig · V10",t:"Drop-Sätze und Rest-Pause",d:"Im letzten Satz ausgewählter Übungen, mit vorgeschlagenem Gewicht und passendem Timer. Im Plan-Editor pro Übung einstellbar."},
  {s:"Fertig · V8",t:"Sprüche zum Durchtippen",d:"Antippen zeigt den nächsten Gedanken, das Herz speichert deine Favoriten."},
@@ -1225,7 +1214,7 @@ function renderTraining(){
  if(slot==="am"){renderAM();return}
  const day=P[cur];const st=getState(day);
  let total=0,got=0;
- const items=visIdx(day).map(i=>{
+ const items=day.ex.slice(0,exCount(day)).map((_,i)=>{
   const e=exAt(day,i);
   const n=nSets(e);total+=n;const h=hist(e.n);const last=h[h.length-1];const sg=suggest(e,last);
   const preKg=sg&&sg.kg!=null?fmt(sg.kg):"";
@@ -1250,7 +1239,7 @@ function renderTraining(){
   return `<article class="ex${g===n+X2?' done':''}">${mediaHTML(e)}<div class="fig">${fig(e.m)}</div><div class="exbody">
    <div class="extop"><h3>${esc(e.n)}</h3><span class="num">${String(i+1).padStart(2,'0')}</span></div>
    ${e.ss?`<span class="ss">Supersatz ${e.ss}${day.ex[i+1]&&day.ex[i+1].ss===e.ss?': direkt weiter zur nächsten Übung':': danach Pause'}</span>`:''}
-   ${e.xtra?`<span class="swapped fx">Extra, nur für dieses Training <button class="reset xdel" data-xdel="${i}">Entfernen</button></span>`:''}${e.fx?`<span class="swapped fx">Fokus-Übung: ${esc(FOCUS[focusKey()].label)}. Kommt zuerst, solange du noch frisch bist.</span>`:''}${e.fmove?`<span class="swapped fx">Fokus: nach vorne gezogen</span>`:''}${e.swapped?`<span class="swapped">Getauscht${e.swapToday?' (nur heute)':''} statt: ${esc(e.orig)}</span>`:''}
+   ${e.fx?`<span class="swapped fx">Fokus-Übung: ${esc(FOCUS[focusKey()].label)}. Kommt zuerst, solange du noch frisch bist.</span>`:''}${e.fmove?`<span class="swapped fx">Fokus: nach vorne gezogen</span>`:''}${e.swapped?`<span class="swapped">Getauscht${e.swapToday?' (nur heute)':''} statt: ${esc(e.orig)}</span>`:''}
    <div class="row"><span class="dose">${n} × ${e.r}</span><span class="muscles">${e.m.map(k=>LBL[k]).join(' · ')}</span></div>
    <p class="cue">${e.c}</p>
    ${noteUI}
@@ -1271,8 +1260,8 @@ function renderTraining(){
  if(deloadOn())banners.push(`<div class="banner"><b>Erholungswoche aktiv.</b><span>2 Sätze pro Übung, ca. 30 % weniger Gewicht. Endet am ${new Date(store.get("gym.deloadUntil",0)).toLocaleDateString('de-DE')}.</span></div>`);
  else if(deloadDue())banners.push(`<div class="banner"><b>Zeit für eine Erholungswoche?</b><span>Du trainierst seit über 6 Wochen ohne Pause. Eine lockere Woche schützt Gelenke, danach bist du stärker. Einschalten unter Einstellungen.</span></div>`);
  const start=st._start;
- $("day").innerHTML=`${banners.join('')}<div class="dayhead"><h2>${day.wd}: ${day.name}</h2><span class="meta">${visIdx(day).length} Übungen · ${total} Sätze · ${day.time} · <span id="cnt">${got}/${total} erledigt</span><span id="elapsed">${start&&Date.now()-start<6*3600e3?` · läuft seit ${Math.max(1,Math.round((Date.now()-start)/60000))} Min`:''}</span></span><div class="progress"><div style="width:${total?got/total*100:0}%"></div></div>${start?"":`<button class="btn primary" id="start-btn">Training starten</button><span class="sub">Startet die Zeitmessung. Passiert auch automatisch beim ersten Eintrag.</span>`}</div><div class="list">${items}</div>
- ${addExHTML()}<button class="finish" id="finish"${got===0?' disabled':''}>Training abschließen</button>${toast?`<p class="toast" role="status">${toast}</p>`:''}<button class="reset" id="reset">Eingaben für ${day.wd} zurücksetzen</button>`;
+ $("day").innerHTML=`${banners.join('')}<div class="dayhead"><h2>${day.wd}: ${day.name}</h2><span class="meta">${exCount(day)} Übungen · ${total} Sätze · ${day.time} · <span id="cnt">${got}/${total} erledigt</span><span id="elapsed">${start&&Date.now()-start<6*3600e3?` · läuft seit ${Math.max(1,Math.round((Date.now()-start)/60000))} Min`:''}</span></span><div class="progress"><div style="width:${total?got/total*100:0}%"></div></div>${start?"":`<button class="btn primary" id="start-btn">Training starten</button><span class="sub">Startet die Zeitmessung. Passiert auch automatisch beim ersten Eintrag.</span>`}</div><div class="list">${items}</div>
+ <button class="finish" id="finish"${got===0?' disabled':''}>Training abschließen</button>${toast?`<p class="toast" role="status">${toast}</p>`:''}<button class="reset" id="reset">Eingaben für ${day.wd} zurücksetzen</button>`;
  toast="";hookAnims();
 }
 function deloadDue(){const log=logAll().filter(l=>!l.am);if(log.length<20)return false;const first=new Date(log[0].date).getTime();const lastDl=store.get("gym.deloadUntil",0);const since=Math.max(first,lastDl);return Date.now()-since>42*864e5}
@@ -1310,16 +1299,12 @@ $("day").addEventListener('click',e=>{
  if(e.target.id==='sunday-go'){store.set("gym.sundayOk",iso(new Date()));cur=+e.target.dataset.i;renderTraining();window.scrollTo({top:0});return}
  if(e.target.id==='start-btn'){const st=getState(day);st._start=Date.now();st._last=Date.now();store.set("gym.cur."+day.id,st);renderTraining();return}
  if(e.target.id==='stale-finish'){finish(day);return}
- if(e.target.id==='xadd-open'){keep(()=>{addOpen=true});return}
- if(e.target.id==='xadd-cancel'){keep(()=>{addOpen=false});return}
- if(e.target.id==='xadd-go'){const n=$("xadd-sel").value;const s=+$("xadd-s").value||3;if(LIB[n]){addExtra(day,n,s)}addOpen=false;const y=window.scrollY;renderTraining();window.scrollTo({top:y});return}
- const xd=e.target.closest('[data-xdel]');if(xd){removeExtra(day,+xd.dataset.xdel);const y=window.scrollY;renderTraining();window.scrollTo({top:y});return}
- if(e.target.id==='stale-drop'){store.set("gym.cur."+day.id,{});clearExtras(day.id);renderTraining();return}
+ if(e.target.id==='stale-drop'){store.set("gym.cur."+day.id,{});renderTraining();return}
  if(e.target.id==='lowday-off'){store.set("gym.lowDay","");renderTraining();return}
- if(e.target.id==='reset'){store.set("gym.cur."+day.id,{});clearExtras(day.id);renderTraining();return}
+ if(e.target.id==='reset'){store.set("gym.cur."+day.id,{});renderTraining();return}
  if(e.target.id==='finish')finish(day);
 });
-function applySwap(day,i,name,today){if(day.ex[i].xtra){const x=store.get("gym.extra."+day.id,{list:[]});const k=+String(day.ex[i].src).slice(1);if(x.list[k]){x.list[k].n=name;store.set("gym.extra."+day.id,x)}rebuildP();const st=getState(day);delete st[i];store.set("gym.cur."+day.id,st);const y=window.scrollY;openSwap.delete(day.id+"-"+i);renderTraining();window.scrollTo({top:y});return}const map=store.get("gym.swap",{});const key=day.id+"-"+i;const orig=day.ex[i].n;
+function applySwap(day,i,name,today){const map=store.get("gym.swap",{});const key=day.id+"-"+i;const orig=day.ex[i].n;
  if(name===orig)delete map[key];else map[key]=today?{n:name,d:iso(new Date())}:name;store.set("gym.swap",map);
  const st=getState(day);delete st[i];store.set("gym.cur."+day.id,st);const y=window.scrollY;openSwap.delete(key);renderTraining();window.scrollTo({top:y})}
 let swapTodayPref=store.get("gym.swapToday",true);
@@ -1330,10 +1315,10 @@ $("day").addEventListener('change',e=>{
 $("day").addEventListener('input',e=>{
  if(e.target.dataset.note!==undefined){const notes=store.get("gym.note",{});const v=e.target.value.trim();if(v)notes[e.target.dataset.note]=v;else delete notes[e.target.dataset.note];store.set("gym.note",notes);return}
  const f=e.target.dataset.f;if(!f)return;const day=P[cur];const st=getState(day);const c=cell(st,+e.target.dataset.i,+e.target.dataset.s);c[f]=e.target.value.trim();if(!st._start)st._start=Date.now();st._last=Date.now();store.set("gym.cur."+day.id,st);updCount()});
-function updCount(){const day=P[cur];const st=getState(day);let g=0,t=0;visIdx(day).forEach(i=>{const e=exAt(day,i);const n=nSets(e)+nExtra(e);t+=n;for(let s=0;s<n;s++)if(filled((st[i]||[])[s],e))g++});const m=$("cnt");if(m)m.textContent=`${g}/${t} erledigt`;const f=$("finish");if(f)f.disabled=g===0;const pb=document.querySelector(".dayhead .progress div");if(pb)pb.style.width=(t?g/t*100:0)+"%";const sb=$("start-btn");if(sb&&st._start)sb.remove()}
+function updCount(){const day=P[cur];const st=getState(day);let g=0,t=0;day.ex.slice(0,exCount(day)).forEach((_,i)=>{const e=exAt(day,i);const n=nSets(e)+nExtra(e);t+=n;for(let s=0;s<n;s++)if(filled((st[i]||[])[s],e))g++});const m=$("cnt");if(m)m.textContent=`${g}/${t} erledigt`;const f=$("finish");if(f)f.disabled=g===0;const pb=document.querySelector(".dayhead .progress div");if(pb)pb.style.width=(t?g/t*100:0)+"%";const sb=$("start-btn");if(sb&&st._start)sb.remove()}
 function finish(day){
  const st=getState(day);const ex={};const prs=[];let vol=0;
- visIdx(day).forEach(i=>{const e=exAt(day,i);
+ day.ex.slice(0,exCount(day)).forEach((_,i)=>{const e=exAt(day,i);
   const done=(st[i]||[]).slice(0,nSets(e)).filter(c=>filled(c,e)&&c.reps!=="").map(c=>e.bw?{reps:num(c.reps)}:{kg:num(c.kg),reps:num(c.reps)}).filter(x=>isFinite(x.reps)&&(e.bw||isFinite(x.kg)));
   const xs=(st[i]||[]).slice(nSets(e),nSets(e)+nExtra(e)).filter(c=>filled(c,e)&&c.reps!=="").map(c=>e.bw?{reps:num(c.reps),x:1}:{kg:num(c.kg),reps:num(c.reps),x:1}).filter(x=>isFinite(x.reps)&&(e.bw||isFinite(x.kg)));
   if(!done.length)return;
@@ -1345,7 +1330,7 @@ function finish(day){
  const before=unlockedIds();
  const log=logAll();log.push({date:new Date(t0).toISOString(),day:day.id,ex,dur,vol:Math.round(vol),...(lowDay()?{low:1}:{})});store.set("gym.log",log);
  const fresh=BADGES.filter(b=>!before.includes(b.id)&&b.ok());
- store.set("gym.cur."+day.id,{});clearExtras(day.id);stopTimer();
+ store.set("gym.cur."+day.id,{});stopTimer();
  toast=(prs.length?`Eingetragen. Neuer Rekord bei: ${prs.join(", ")}!`:"Eingetragen. Stark, dass du da warst.")+(dur?` ${dur} Min., ${fmtK(vol)} kg bewegt.`:"")+(fresh.length?` Neuer Erfolg: ${fresh.map(b=>b.t).join(", ")}!`:"");
  if(prs.length||fresh.length)celebrate();
  renderTraining();const f=$("finish");if(f)window.scrollTo({top:f.offsetTop-200});
@@ -1700,7 +1685,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 
 /* ---------- Backup ---------- */
 function exportData(){const data={};try{for(let k=0;k<localStorage.length;k++){const key=localStorage.key(k);if(key.startsWith("gym."))data[key]=localStorage.getItem(key)}}catch(e){}
- return JSON.stringify({app:"tims-gym-plan",version:18,exported:new Date().toISOString(),data})}
+ return JSON.stringify({app:"tims-gym-plan",version:16,exported:new Date().toISOString(),data})}
 function bkStatus(t,ok){$("bk-status").textContent=t;$("bk-status").classList.toggle('ok',!!ok)}
 $("bk-save").onclick=async()=>{
  const json=exportData();const name=`gym-backup-${iso(new Date())}.json`;
@@ -1747,32 +1732,6 @@ $("focus").addEventListener('click',e=>{
  if(b)setFocus(b.dataset.focus);else setFocus(focusKey(),+l.dataset.flvl);
  renderPlan();window.scrollTo({top:y});
 });
-
-/* ---------- Extra-Übungen (nur für dieses Training) ---------- */
-let addOpen=false;
-function addExHTML(){
- if(slot!=="pm")return "";
- if(!addOpen)return `<button class="btn addex" id="xadd-open">+ Übung hinzufügen</button>`;
- return `<div class="card addexbox"><b>Extra-Übung für dieses Training</b><label class="status" for="xadd-sel">Übung</label><select class="pick" id="xadd-sel">${libOptions()}</select>
- <label class="status" for="xadd-s">Sätze</label><select class="pick" id="xadd-s">${[1,2,3,4,5].map(n=>`<option${n===3?' selected':''}>${n}</option>`).join('')}</select>
- <div class="btns2"><button class="btn primary" id="xadd-go">Hinzufügen</button><button class="btn" id="xadd-cancel">Abbrechen</button></div>
- <p class="status">Wird ganz normal getrackt und kommt in Verlauf und Bestwerte. Nach dem Abschließen verschwindet sie wieder aus dem Plan.</p></div>`;
-}
-function addExtra(day,n,s){
- const st=getState(day);const x=store.get("gym.extra."+day.id,null);
- const list=(x&&(x.d===iso(new Date())||st._start)&&Array.isArray(x.list))?x.list:[];
- const big=LIB[n].m.length>=3;list.push({n,s,r:LIB[n].bw?"10–15":(/s$/.test(n)?"30–45 s":(big?"8–12":"10–15")),p:big?90:60});
- store.set("gym.extra."+day.id,{d:iso(new Date()),list});
- if(!st._start){st._start=Date.now();store.set("gym.cur."+day.id,st)}
- rebuildP();
-}
-function removeExtra(day,i){
- const ex=day.ex[i];if(!ex||!ex.xtra)return;const k=+String(ex.src).slice(1);
- const x=store.get("gym.extra."+day.id,{list:[]});x.list.splice(k,1);store.set("gym.extra."+day.id,x);
- const st=getState(day);const ns={};Object.keys(st).forEach(key=>{if(/^\d+$/.test(key)){const n=+key;if(n<i)ns[n]=st[key];else if(n>i)ns[n-1]=st[key]}else ns[key]=st[key]});store.set("gym.cur."+day.id,ns);
- rebuildP();
-}
-function clearExtras(id){try{localStorage.removeItem("gym.extra."+id)}catch(e){}rebuildP()}
 </script>
 
 </body>
