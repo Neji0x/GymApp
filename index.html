@@ -581,7 +581,7 @@ section.info{display:grid;gap:12px}
         <p class="status" id="bk-status" aria-live="polite"></p>
       </div>
     </section>
-    <p class="credit">Übungsfotos: <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener">Free Exercise DB</a>, gemeinfrei (Unlicense). Animationen und Plan: selbst erstellt. Version 21.</p>
+    <p class="credit">Übungsfotos: <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener">Free Exercise DB</a>, gemeinfrei (Unlicense). Animationen und Plan: selbst erstellt. Version 22.</p>
   </section>
 </div>
 
@@ -755,6 +755,8 @@ const D={
   draw:(J)=>rc(40,G-3,120,3,"var(--line)")+drawSide(J,{noFarArm:1,noFarLeg:1})},
  benchDB:{v:"side",A:{hip:[100,104],t:270,ua:120,fa:345,th:100,sh:155},B:{ua:12,fa:0},
   draw:(J)=>drawSide(J,{back:bench(30,116,110)})+db(J.ha)},
+ lunge:{v:"side",A:{hip:[98,88],t:2,ua:180,fa:180,th:152,sh:180,th2:196,sh2:214},B:{hip:[98,112],t:4,ua:180,fa:180,th:98,sh:184,th2:190,sh2:262},
+  draw:(J)=>drawSide(J)+plate([J.ha[0],J.ha[1]+2])},
  squatSmith:{v:"side",A:{hip:[96,86],t:2,ua:205,fa:20,th:180,sh:180},B:{hip:[86,112],t:30,th:105,sh:200},
   draw:(J)=>rc(J.sh[0]-1.5,4,3,G-4,LN)+drawSide(J)+plate([J.sh[0],J.sh[1]-2])},
  legRaise:{v:"side",A:{hand:[100,6],t:0,ua:0,fa:0,th:180,sh:180,ft:120},B:{t:352,th:78,sh:170,ft:100},
@@ -762,7 +764,7 @@ const D={
 };
 /* Übung -> Animation */
 const MAP={
- "Überzüge am Kabel (gestreckte Arme)":"straightArm","Shrugs Kurzhantel":"shrug","Hyperextensions":"hyperext","Rumänisches Kreuzheben Kurzhantel":"rdl","Hip Thrust":"hipThrust","Einarmiges Kurzhantel-Rudern":"rowOneArm","Unterarm-Curls Kurzhantel":"wristCurl","Bauchmaschine (Crunch)":"abMachine","Seitstütz":"sidePlank","Bankdrücken Kurzhantel":"benchDB","Kniebeuge (Multipresse)":"squatSmith",
+ "Überzüge am Kabel (gestreckte Arme)":"straightArm","Shrugs Kurzhantel":"shrug","Hyperextensions":"hyperext","Rumänisches Kreuzheben Kurzhantel":"rdl","Hip Thrust":"hipThrust","Einarmiges Kurzhantel-Rudern":"rowOneArm","Unterarm-Curls Kurzhantel":"wristCurl","Bauchmaschine (Crunch)":"abMachine","Seitstütz":"sidePlank","Bankdrücken Kurzhantel":"benchDB","Kniebeuge (Multipresse)":"squatSmith","Ausfallschritte Kurzhantel":"lunge",
  "Bankdrücken (Multipresse oder Langhantel)":"benchSmith","Schrägbankdrücken Kurzhantel":"inclineDB","Schulterpresse (Maschine)":"shoulderPress","Butterfly (Maschine)":"flyMachine","Seitheben Kurzhantel":"lateralDB","Trizepsdrücken am Kabel (Seil)":"pushdown",
  "Latzug breit":"pulldown","Rudern sitzend am Kabel":"rowCable","Reverse Butterfly (Maschine)":"reverseFly","Bizeps-Curls Kurzhantel":"curlDB","Hammer-Curls Kurzhantel":"hammerDB",
  "Beinpresse":"legPress","Beinstrecker (Maschine)":"legExt","Beinbeuger (Maschine)":"legCurl","Wadenheben (Maschine)":"calf","Crunches am Kabel":"cableCrunch","Unterarmstütz (Plank)":"plank",
@@ -831,6 +833,7 @@ const LIB={
  "Rumänisches Kreuzheben Kurzhantel":{ph:"Stiff-Legged_Dumbbell_Deadlift",db:1,m:["ham","glute","lowback"],c:"Knie leicht gebeugt, Po nach hinten schieben, Rücken gerade. Runter bis du die Dehnung hinten im Bein spürst.",q:"Rumänisches Kreuzheben Kurzhantel Technik",alt:["Hip Thrust","Beinbeuger (Maschine)"]},
  "Hip Thrust":{ph:"Barbell_Hip_Thrust",bar:20,m:["glute","ham"],c:"Schulterblätter auf der Bank, Kinn zur Brust. Oben Po fest anspannen, 1 Sek halten. Gibt es auch als Maschine.",q:"Hip Thrust richtig ausführen",alt:["Hip Thrust Maschine","Rumänisches Kreuzheben Kurzhantel"]},
  "Hip Thrust Maschine":{ph:"Barbell_Hip_Thrust",phNote:"gleiche Bewegung mit Langhantel",m:["glute","ham"],c:"Rücken ans Polster, Gurt über die Hüfte, Füße hüftbreit auf die Plattform. Hüfte hochdrücken, bis der Körper gerade ist, oben den Po 1 Sek. anspannen. Als Gewicht die aufgelegten Scheiben eintragen.",q:"Hip Thrust Maschine Technik",alt:["Hip Thrust","Rumänisches Kreuzheben Kurzhantel"]},
+ "Ausfallschritte Kurzhantel":{ph:"Dumbbell_Lunges",db:1,m:["quad","glute","ham"],c:"In jede Hand eine Hantel, großer Schritt nach vorne. Senkrecht absinken, bis das hintere Knie fast den Boden berührt, dann über die vordere Ferse hochdrücken. Oberkörper aufrecht. Wiederholungen pro Bein zählen, Gewicht pro Hantel eintragen.",q:"Ausfallschritte Kurzhantel richtig ausführen",alt:["Beinpresse","Kniebeuge (Multipresse)"]},
  "Beinstrecker (Maschine)":{ph:"Leg_Extensions",m:["quad"],c:"Oben kurz halten, langsam ablassen.",q:"Beinstrecker Maschine Technik",alt:["Beinpresse"]},
  "Beinbeuger (Maschine)":{ph:"Seated_Leg_Curl",m:["ham"],c:"Polster knapp über der Ferse, langsam zurücklassen.",q:"Beinbeuger Maschine Technik",alt:["Rumänisches Kreuzheben Kurzhantel"]},
  "Wadenheben (Maschine)":{ph:"Standing_Calf_Raises",m:["calf"],c:"Unten voll dehnen, oben 1 Sek halten.",q:"Wadenheben Maschine Technik",alt:[]},
@@ -851,10 +854,10 @@ const P_DEFAULT=[
 {id:"di",wd:"Di",short:"Pull",type:"pull",name:"Pull A: Rücken breit + Bizeps",time:"ca. 70 Min",ex:[
  X("Latzug breit",4,"8–12",120),X("T-Bar Rudern (Brustpolster)",4,"8–12",120),X("Überzüge am Kabel (gestreckte Arme)",3,"12–15",60),
  X("Reverse Butterfly (Maschine)",3,"12–15",60),X("Schrägbank-Curls Kurzhantel",3,"8–12",75),X("Hyperextensions",2,"12–15",60)]},
-{id:"mi",wd:"Mi",short:"Beine",type:"legs",name:"Leg Day",time:"ca. 75 Min",ex:[
- X("Kniebeuge (Multipresse)",3,"6–10",150),X("Rumänisches Kreuzheben Kurzhantel",3,"8–12",120),X("Beinpresse",3,"10–12",120),
- X("Beinbeuger (Maschine)",3,"10–12",75),X("Beinstrecker (Maschine)",2,"12–15",60),X("Hip Thrust Maschine",2,"8–12",90),
- X("Wadenheben (Maschine)",3,"10–15",60),X("Beinheben hängend",3,"10–15",60)]},
+{id:"mi",wd:"Mi",short:"Beine",type:"legs",name:"Leg Day komplett",time:"ca. 90 Min",ex:[
+ X("Kniebeuge (Multipresse)",4,"6–10",150),X("Rumänisches Kreuzheben Kurzhantel",3,"8–12",120),X("Beinpresse",3,"10–12",120),
+ X("Ausfallschritte Kurzhantel",3,"10–12",90),X("Beinbeuger (Maschine)",3,"10–12",75),X("Beinstrecker (Maschine)",3,"12–15",60,"","drop"),
+ X("Hip Thrust Maschine",3,"8–12",90),X("Wadenheben (Maschine)",4,"10–15",60),X("Beinheben hängend",3,"10–15",60)]},
 {id:"do",wd:"Do",short:"Push",type:"push",name:"Push B: Brust-Maschinen + Schultern",time:"ca. 65 Min",ex:[
  X("Schrägbank-Brustpresse (Maschine)",4,"8–12",120),X("Dips am Barren",3,"8–15",90),X("Butterfly (Maschine)",3,"10–12",60,"","drop"),
  X("Schulterdrücken Kurzhantel (sitzend)",3,"8–12",90),X("Seitheben am Kabel (einarmig)",3,"12–15",45),X("Trizepsdrücken am Kabel (Stange)",3,"8–12",75)]},
@@ -929,6 +932,7 @@ if(store.get("gym.planVer",0)<10){try{Object.keys(localStorage).filter(k=>k.star
 if(store.get("gym.planVer",0)===11){try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k));if(!store.get("gym.plan",null))localStorage.removeItem("gym.swap")}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",12)}
 if(store.get("gym.planVer",0)===12){try{localStorage.removeItem("gym.cur.mi");if(!store.get("gym.plan",null)){const sw=store.get("gym.swap",{});Object.keys(sw).filter(k=>k.startsWith("mi-")).forEach(k=>delete sw[k]);store.set("gym.swap",sw)}}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",13)}
 if(store.get("gym.planVer",0)===13){try{Object.keys(localStorage).filter(k=>/^gym\.cur\.(mo|di|mi|do|fr|sa)$/.test(k)).forEach(k=>localStorage.removeItem(k));if(!store.get("gym.plan",null)){const sw=store.get("gym.swap",{});Object.keys(sw).filter(k=>/^(mo|di|mi|do|fr|sa)-/.test(k)).forEach(k=>delete sw[k]);store.set("gym.swap",sw)}}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",14)}
+if(store.get("gym.planVer",0)===14){try{localStorage.removeItem("gym.cur.mi");if(!store.get("gym.plan",null)){const sw=store.get("gym.swap",{});Object.keys(sw).filter(k=>k.startsWith("mi-")).forEach(k=>delete sw[k]);store.set("gym.swap",sw)}}catch(e){}if(store.get("gym.plan",null))store.set("gym.planUpdate",1);store.set("gym.planVer",15)}
 if(store.get("gym.planVer",0)<5){try{Object.keys(localStorage).filter(k=>k.startsWith("gym.cur.")).forEach(k=>localStorage.removeItem(k))}catch(e){}store.set("gym.planVer",5)}
 
 
@@ -1218,7 +1222,7 @@ function myPlansHTML(){
 }
 const edObj=()=>typeof editDay==="string"?MY.find(p=>p.id===editDay):PB[editDay];
 function renderPlan(){
- const upd=store.get("gym.planUpdate",0)?`<div class="banner"><b>Neuer Standardplan verfügbar: Phase 3.</b><span>Auf deine Zahlen aus 2 Monaten angepasst: weniger Übungen pro Tag, weniger Arm-Volumen, voller Leg Day. Du hast deinen Plan selbst bearbeitet, deshalb wurde er nicht automatisch ersetzt.</span><div class="btns2"><button class="btn primary" id="plan-upd-yes">Neuen Plan übernehmen</button><button class="btn" id="plan-upd-no">Meinen behalten</button></div></div>`:"";
+ const upd=store.get("gym.planUpdate",0)?`<div class="banner"><b>Neuer Standardplan verfügbar: Phase 3.</b><span>Auf deine Zahlen aus 2 Monaten angepasst: weniger Übungen pro Tag, weniger Arm-Volumen, kompletter Leg Day am Mittwoch. Du hast deinen Plan selbst bearbeitet, deshalb wurde er nicht automatisch ersetzt.</span><div class="btns2"><button class="btn primary" id="plan-upd-yes">Neuen Plan übernehmen</button><button class="btn" id="plan-upd-no">Meinen behalten</button></div></div>`:"";
  $("plan").innerHTML=upd+myPlansHTML()+P.map((d,i)=>{if(editDay===i)return editorHTML(PB[i],i);const t=TYPES[d.type];const a=AM[d.id];
   return `<article class="card plan-day" style="--c:${t.c}"><header><h3>${d.wd}: ${esc(d.name)}</h3><span class="num">${d.time}</span></header>
   <ol>${d.ex.map((_,j)=>{const e=exAt(d,j);return `<li>${e.fx?'<b class="fxtag">Fokus</b> ':''}${e.fmove?'<b class="fxtag">Fokus zuerst</b> ':''}${e.xtra?'<b class="fxtag">Extra heute</b> ':''}${esc(e.n)} <span>${nSets(e)} × ${e.r}${e.ss?` · Supersatz ${e.ss}`:''}${e.t?` · ${TECH[e.t]}`:''}</span></li>`}).join('')}</ol>
@@ -1230,6 +1234,7 @@ function renderPlan(){
  renderLib();renderBag();
 }
 const ROAD=[
+ {s:"Fertig · V22",t:"Leg Day komplett",d:"Mittwoch mit 9 Übungen: Kniebeuge, Kreuzheben, Beinpresse, Ausfallschritte, Beinbeuger, Beinstrecker, Hip Thrust, Waden und Bauch."},
  {s:"Fertig · V21",t:"Plan Phase 3 aus deinen Zahlen",d:"Weniger Übungen pro Tag, weniger Arme, voller Leg Day. Gewichtsvorschläge kennen jetzt die echten Stufen in deinem Gym."},
  {s:"Fertig · V20",t:"Eigene Pläne und freies Training",d:"Leer starten oder eigene Pläne anlegen, benennen und jederzeit statt des Tagesplans machen."},
  {s:"Fertig · V20",t:"Stillstand-Erkennung",d:"Nach 3 Einheiten ohne Fortschritt schlägt die App pro Übung etwas Konkretes vor."},
@@ -1822,7 +1827,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 
 /* ---------- Backup ---------- */
 function exportData(){const data={};try{for(let k=0;k<localStorage.length;k++){const key=localStorage.key(k);if(key.startsWith("gym."))data[key]=localStorage.getItem(key)}}catch(e){}
- return JSON.stringify({app:"tims-gym-plan",version:21,exported:new Date().toISOString(),data})}
+ return JSON.stringify({app:"tims-gym-plan",version:22,exported:new Date().toISOString(),data})}
 function bkStatus(t,ok){$("bk-status").textContent=t;$("bk-status").classList.toggle('ok',!!ok)}
 $("bk-save").onclick=async()=>{
  const json=exportData();const name=`gym-backup-${iso(new Date())}.json`;
