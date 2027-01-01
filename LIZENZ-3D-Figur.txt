@@ -1,0 +1,11 @@
+athlet.bin: 3D-Figur, abgeleitet von
+- Z-Anatomy (Gauthier Kervyn, Marcin Zielinski), https://github.com/Z-Anatomy
+- BodyParts3D, (c) The Database Center for Life Science, CC Attribution-Share Alike 2.1 Japan
+Aenderungen: Auswahl, Muskelmasse, Vereinfachung, Skelett und Gewichte, eigenes Dateiformat.
+Weitergabe dieser Datei unter CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/deed.de
+archivo.woff2: Schrift Archivo, SIL Open Font License 1.1
+
+Weitere Bausteine:
+QR Code Generator for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT-Lizenz (http://www.opensource.org/licenses/mit-license.php)
+jsQR, Apache-Lizenz 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+MediaPipe Tasks Vision (Google), Apache-Lizenz 2.0, wird nur beim Kamera-Coach aus dem Netz geladen

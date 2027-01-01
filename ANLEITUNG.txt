@@ -1,28 +1,13 @@
-GYM-PLAN APP – KOMPLETTPAKET VERSION 15
+GYM-PLAN APP, KOMPLETTPAKET VERSION 27
 
-Dieses Paket enthält ALLES. Du musst keine alten Updates nachholen.
+Vorher in der App: Einstellungen, Backup speichern.
 
-HOCHLADEN
 1. Zip auf dem PC entpacken.
-2. Im Repository "GymApp": "Add file" -> "Upload files".
-3. ALLE Dateien aus dem entpackten Ordner markieren (Strg + A) und hineinziehen.
-   Gleichnamige Dateien werden einfach ersetzt, nichts geht kaputt.
+2. Im Repository "GymApp": "Add file", dann "Upload files".
+3. Alle Dateien aus dem Ordner hineinziehen. Gleichnamige Dateien werden ersetzt.
+   Wenn GitHub meckert (mehr als 100 Dateien auf einmal): zuerst die Bilder, dann den Rest.
 4. "Commit changes" klicken.
-5. 5-10 Minuten warten. App am iPhone öffnen, komplett schließen, nochmal öffnen.
-   In den Einstellungen ganz unten muss "Version 15" stehen.
+5. 5 bis 10 Minuten warten, App am iPhone schliessen und zweimal oeffnen.
+   In den Einstellungen ganz unten muss "Version 27" stehen.
 
-Deine Trainings, Rekorde und Einstellungen bleiben erhalten.
-Angefangene, noch nicht abgeschlossene Sätze werden einmal zurückgesetzt.
-
-WAS SEIT VERSION 9 NEU IST
-- V10: Oberkörper-Fokus, Beine nur kurz am Mittwoch; Drop-Sätze und Rest-Pause
-- V11: Dips am Barren statt Maschine, Bank-Dips als Alternative
-- V12: Jede Übung frei tauschbar ("nur heute" oder dauerhaft);
-       T-Bar Rudern und Hip Thrust Maschine
-- V13: Training zählt ab Start (auch nach Mitternacht richtig);
-       Kalender: nachtragen, verschieben, löschen; alte Einträge werden repariert
-- V14: Schrägbank-Brustpresse (Maschine)
-- V15: Eingetragene Sätze zählen automatisch (ohne Abhaken);
-       "Training starten"-Button; Pausentimer abschaltbar (Aus/Kurz/Mittel/Normal)
-
-Übungsfotos: Free Exercise DB (github.com/yuhonas/free-exercise-db), gemeinfrei (Unlicense).
+Deine Trainingsdaten liegen auf dem iPhone und bleiben beim Update erhalten.
